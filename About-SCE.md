@@ -8,3 +8,6 @@ Not only has SCE gotten better but so have I and will continue to improve so som
 
 **The original SCE:**
 ![Screenshot 2025-05-28 195435](https://github.com/user-attachments/assets/a38063a1-a737-4e43-9a4f-dd7e70e89d28)
+
+**Tetris made in a later version of SCE**
+![Screenshot 2025-05-28 195257](https://github.com/user-attachments/assets/55dafadc-7ee2-44ae-8faf-2a4684d2a2ce)
