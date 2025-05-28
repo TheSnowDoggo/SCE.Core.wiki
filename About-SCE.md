@@ -9,7 +9,7 @@ Note that SCE has changed a lot but currently it's split into SCE.Core (this one
 Not only has SCE gotten better but so have I and will continue to improve so some of the code I am less proud of, but despite that I hope that anyone reading this can find some use of it, but even if not it's mostly just a fun passion project so win win!
 
 ### Some screenshots of old SCE versions
-(Screenshots taken recently for the article)
+Note: Screenshots were taken after the fact and are in chronological order.
 
 **The original SCE:**
 ![Screenshot 2025-05-28 195435](https://github.com/user-attachments/assets/a38063a1-a737-4e43-9a4f-dd7e70e89d28)
@@ -19,3 +19,8 @@ Not only has SCE gotten better but so have I and will continue to improve so som
 
 **LMS, a turn-based strategy game**
 ![Screenshot 2025-05-28 195521](https://github.com/user-attachments/assets/437918b6-1f62-47a0-956d-ac8a53d7e338)
+
+**Luna Editor, an image editor for creating and exporting images (DisplayMaps) in the SCE SIF format.**
+![Screenshot 2025-05-28 201449](https://github.com/user-attachments/assets/6bd6feae-764e-4674-8bf4-2ed35ebe07f8)
+
+
