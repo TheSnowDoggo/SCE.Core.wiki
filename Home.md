@@ -1,6 +1,6 @@
 ### Intro
 
-SCE stands for Snow Console Engine and it's by far the project I've worked the longest on (the original project was made in September 2022) and I have been working on and off on it since (there has been some long spells of doing other stuff).
+SCE stands for Snow Console Engine and the original version was made in September 2022. Since then I've been working on it on and off (especially a lot recently). 
 
 It was originally made to help me make simple console app games like tetris it has much outgrown its original intent.
 
