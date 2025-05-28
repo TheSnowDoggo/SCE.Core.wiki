@@ -6,7 +6,7 @@ Note that SCE has changed and moved a lot but currently it's split into SCE.Core
 
 I hope that anyone reading this can find some use of it, but even if not it's mostly just a fun passion project so win win!
 
-### Some screenshots of old SCE versions
+### Screenshots of SCE over the years
 Note: Screenshots were taken after the fact and are in chronological order.
 
 **The original SCE:**
