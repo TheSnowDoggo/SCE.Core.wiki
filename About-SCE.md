@@ -23,4 +23,7 @@ Note: Screenshots were taken after the fact and are in chronological order.
 **Luna Editor, an image editor for creating and exporting images (DisplayMaps) in the SCE SIF format.**
 ![Screenshot 2025-05-28 201449](https://github.com/user-attachments/assets/6bd6feae-764e-4674-8bf4-2ed35ebe07f8)
 
+**SCE v3.4.3 modified demo**
+![Screenshot 2025-05-28 201830](https://github.com/user-attachments/assets/54d38202-5b23-4ebd-aa23-4327b92b8ff2)
+
 
