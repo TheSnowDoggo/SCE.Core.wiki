@@ -1,6 +1,6 @@
 ### Intro
 
-SCE stands for Snow Console Engine and the original version was made in September 2022. Since then I've been working on it on and off (especially a lot recently). 
+SCE stands for Snow Console Engine and it's a C# rendering engine for console apps. The original version was made in September 2022 and since then I've been working on it on and off (especially a lot recently). 
 
 It was originally made to help me make simple console app games like tetris it has much outgrown its original intent.
 
