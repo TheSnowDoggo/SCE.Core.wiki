@@ -1,10 +1,10 @@
 ### Intro
 
-SCE stands for Snow Console Engine and it's a C# rendering engine for console apps. The original version was made in September 2022 and since then I've been working on it on and off (especially a lot recently). It was originally made to help me make simple console app games like tetris it has much outgrown its original intent.
+SCE stands for Snow Console Engine and it's a C# rendering engine for console apps. The original version was made in September 2022 and since then I've been working on it on and off (especially a lot recently). It was originally made to help me make simple console app games like tetris it has much outgrown its original intent. Not only has SCE gotten better but so have I and will continue to improve so there may be issues and bugs especially with the older code, but I am working to improve it!
 
-Note that SCE has changed and moved a lot but currently it's split into SCE.Core (this one) and [SCE.Objects](https://github.com/TheSnowDoggo/SCE.Objects), the latter being much smaller and contains game making specific features as an extension of SCE.Core.
+Note that SCE has changed and moved a lot but currently it's split into SCE.Core (this one) and [SCE.Objects](https://github.com/TheSnowDoggo/SCE.Objects), the latter being much smaller and containing game making specific features as an extension of SCE.Core.
 
-Not only has SCE gotten better but so have I and will continue to improve so some of the code I am less proud of, but despite that I hope that anyone reading this can find some use of it, but even if not it's mostly just a fun passion project so win win!
+I hope that anyone reading this can find some use of it, but even if not it's mostly just a fun passion project so win win!
 
 ### Some screenshots of old SCE versions
 Note: Screenshots were taken after the fact and are in chronological order.
