@@ -6,4 +6,5 @@ Note that SCE has changed a lot but currently it's split into SCE.Core (this one
 
 Not only has SCE gotten better but so have I and will continue to improve so some of the code I am less proud of, but despite that I hope that anyone reading this can find some use of it, but even if not it's mostly just a fun passion project so win win!
 
+**The original SCE**
 ![Screenshot 2025-05-28 195435](https://github.com/user-attachments/assets/a38063a1-a737-4e43-9a4f-dd7e70e89d28)
