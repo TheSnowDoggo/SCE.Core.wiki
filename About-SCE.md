@@ -1,3 +1,5 @@
+# Intro
+
 SCE stands for Snow Console Engine and it's by far the project i've worked the longest on (the original project was made in September 2022) and I have been working on and off on it since (there has been some long spells of doing other stuff).
 
 It was originally made to help me make simple console app games like tetris it has much outgrown its original intent.
@@ -5,6 +7,8 @@ It was originally made to help me make simple console app games like tetris it h
 Note that SCE has changed a lot but currently it's split into SCE.Core (this one) and [SCE.Objects](https://github.com/TheSnowDoggo/SCE.Objects), the latter being much smaller and contains game making specific features as an extension of SCE.Core.
 
 Not only has SCE gotten better but so have I and will continue to improve so some of the code I am less proud of, but despite that I hope that anyone reading this can find some use of it, but even if not it's mostly just a fun passion project so win win!
+
+
 
 **The original SCE:**
 ![Screenshot 2025-05-28 195435](https://github.com/user-attachments/assets/a38063a1-a737-4e43-9a4f-dd7e70e89d28)
