@@ -11,3 +11,6 @@ Not only has SCE gotten better but so have I and will continue to improve so som
 
 **Tetris made in a later version of SCE**
 ![Screenshot 2025-05-28 195257](https://github.com/user-attachments/assets/55dafadc-7ee2-44ae-8faf-2a4684d2a2ce)
+
+**LMS, a turn-based strategy game**
+![Screenshot 2025-05-28 195521](https://github.com/user-attachments/assets/437918b6-1f62-47a0-956d-ac8a53d7e338)
